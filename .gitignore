@@ -1,0 +1,23 @@
+# 1С:Предприятие
+*.cf
+*.cfu
+*.cfe
+*.epf
+*.erf
+*.log
+*.mdb
+*.cd
+*.bak
+1Cv8.1CD
+1Cv8Log/
+1Cv8FTxt/
+configdump/
+configinfo.txt
+ibcmd/
+*.ibcmd
+
+# IDE и ОС
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
